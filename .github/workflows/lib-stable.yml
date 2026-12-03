@@ -1,0 +1,13 @@
+name: lib-stable
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  call-stable:
+    # Pinned to the stable baseline tag. Latest stable is v0.1.0.
+    uses: rakshithrajs17/dependabot-sandbox-lib/.github/workflows/reusable-lib.yml@v0.0.1
+    with:
+      label: stable-pin

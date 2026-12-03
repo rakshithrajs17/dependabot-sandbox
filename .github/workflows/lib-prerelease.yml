@@ -1,0 +1,13 @@
+name: lib-prerelease
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  call-prerelease:
+    # Pinned to a pre-release baseline tag. Newer pre-release is v0.2.0-rc.1.
+    uses: rakshithrajs17/dependabot-sandbox-lib/.github/workflows/wrapper.yml@v0.2.0-rc.0
+    with:
+      label: prerelease-pin
