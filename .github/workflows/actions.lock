@@ -6,6 +6,9 @@ workflows:
     '.github/workflows/probe.yml':
         - 'actions/checkout@v4.0.0'
         - 'actions/setup-go@v6.0.0'
+    '.github/workflows/probe2.yml':
+        - 'actions/checkout@v4.0.0'
+        - 'actions/setup-go@v6.0.0'
 dependencies:
     'actions/checkout@v4.0.0':
         ref: 'v4.0.0'
