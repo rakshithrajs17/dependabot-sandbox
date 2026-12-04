@@ -30,7 +30,7 @@ updates:
     commit-message:
       prefix: "test(deps)"
 
-  # Probe C: github-actions. Scans .github/workflows from `/`.
+  # Probe C: github-actions. Scans `.github/workflows` from `/`.
   - package-ecosystem: github-actions
     directory: /
     schedule:
