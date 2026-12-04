@@ -4,15 +4,15 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/probe.yml':
-        - 'actions/checkout@v4.0.0'
+        - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v6.0.0'
     '.github/workflows/probe2.yml':
-        - 'actions/checkout@v4.0.0'
+        - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v6.0.0'
 dependencies:
-    'actions/checkout@v4.0.0':
-        ref: 'v4.0.0'
-        commit: 'sha1-1e31de5234b9f8995739874a8ce0492dc87873e2'
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
     'actions/setup-go@v6.0.0':
